@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+   <script src="script.js"></script> 
+    
+<form id="form-recruta">
+
+    <div>
+        <label>Nome de codigo</label>
+        <input type="text" id="input-nome">
+
+        <p id="erro-nome" class="hidden error-text">⚠️ min. 6 caracteres.</p>
+    </div>
+
+    <div>
+        <label>Codigo de Acesso</label>
+        <input type="password" id="input-codigo">
+        <p id="erro-codigo" class="hidden error-text">⚠️ min. 6 caracteres</p>
+    </div>
+
+    <button type="submit">autorizar acesso</button>
+
+    <div id="msg-sucesso" class="hiddem success-box">
+        ✅ acesso concedido, agente!
+    </div>
+    
+</form>
+</body>
+</html>
